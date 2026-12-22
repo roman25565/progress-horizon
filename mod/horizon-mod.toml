@@ -1,0 +1,24 @@
+id = "progress"
+name = "Progress"
+version = "1.0.0"
+description = "Installs every client mod of the Progress server as dependencies, pinned by version. No code of its own."
+authors = ["roman25565"]
+license = "MIT"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+
+[dependencies]
+hub_authme = { version = "=0.6.0", reason = "the server's access check" }
+serverkeys = { version = "=0.14.5", reason = "keys and screens for the server's mods" }
+stackoptimized = { version = "=2.2.0", reason = "the server's stack sizes" }
+hub_effortless = { version = "=0.4.1", reason = "build modes the server opens" }
+horizonmatica = { version = "=0.5.5", reason = "schematics" }
+perkgate_horizonmatica = { version = "=0.2.1", reason = "printer perk gate" }
+hub_atlas = { version = "=0.4.1-hub.3", reason = "minimap and world map" }
+create_rs = { version = "=0.1.7", reason = "Create" }
