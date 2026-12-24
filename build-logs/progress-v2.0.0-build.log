@@ -1,0 +1,60 @@
+# Build proof: progress 2.0.0
+date: 2026-12-24T22:57:11Z
+host: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+rustc: rustc 1.99.1 (58cf8f9c3 2026-10-13)
+launcher: horizon-launcher 0.2.125
+source: https://github.com/roman25565/progress-horizon at v2.0.0 (52c166e0fbde2d12d27574f8ae8e17bb942ed071)
+Note: switching to '52c166e0fbde2d12d27574f8ae8e17bb942ed071'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+game = "26.4.1"
+horizon = "fe2aeab55844548807f4d4569ef6d4eae54906b1"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
+--- cargo horizon-mod build (in mod/)
+SDK fe2aeab (build fe2aeab55844548807f4d4569ef6d4eae54906b1) in ./.horizon/sdk
+Built ./target/horizon-mod/progress.hmod
+Nightly compatibility: portable. Carries forward automatically across Nightlies while the API items it uses stay unchanged. No daily rebuild needed.
+Built native library ./target/horizon-mod/native/fe2aeab55844/libprogress.so
+Build log: ./target/horizon-mod/native/fe2aeab55844/build.log
+exit 0
+built   68b34d06356c5b81631552c1fe99065418437097136e3e33edc651eb6998c6c1
+release 68b34d06356c5b81631552c1fe99065418437097136e3e33edc651eb6998c6c1 (progress-2.0.0.hmod)
+MATCH: the release file is byte for byte the package built from the tag
+--- cargo horizon-mod check <release file>
+progress 2.0.0 (native-mod, format native-1/fe2aeab55844548807f4d4569ef6d4eae54906b1/4b21053b491513f3991272cca1898e39889de06c, for 26.4.1)
+  5021 bytes, SHA-256 68b34d06356c5b81631552c1fe99065418437097136e3e33edc651eb6998c6c1, unsigned
+  native source: unsandboxed; not executed by the registry check. Compile and test against the exact pinned Horizon and Mixins revisions before review.
+Nightly compatibility: portable. Carries forward automatically across Nightlies while the API items it uses stay unchanged. No daily rebuild needed.
+--- horizon-launcher native-build (client, nightly-2026-12-24-ee172b7, launcher 0.2.125)
+create_rs.hmod
+horizonmatica_plus.hmod
+hub_atlas.hmod
+hub_authme.hmod
+hub_effortless.hmod
+perkgate_horizonmatica.hmod
+progress.hmod
+serverkeys.hmod
+stackoptimized.hmod
+Registry dependencies are native code. Their build scripts and proc macros run during compilation, before the game starts.
+
+Build scripts: crc32fast 1.5.6, generic-array 0.14.7, getrandom 0.3.4, libc 0.2.191, proc-macro2 1.0.107, quote 1.0.47, serde 1.0.230, serde_core 1.0.230, serde_json 1.0.157, zmij 1.0.23
+
+Proc macros: serde_derive 1.0.230
+Installing the build
+Your mods are built (took 78 s).
+native-ee172b7-a747186242c0 built and selected for its instance.
+exit 0
