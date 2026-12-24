@@ -1,22 +1,27 @@
 # Progress
 
 One mod to install for players of the Progress server on [Horizon](https://playhorizon.dev) (Minecraft: Java Edition
-26.3 in Rust). It has no code of its own: it lists the server's client mods as dependencies, pinned by version, so the
-launcher installs all of them with it.
+26.4.1 in Rust). It has no code of its own: it lists the server's client mods as dependencies, pinned by version, so the
+launcher installs all of them with it. The same set also comes as the modpack `hub_pack` ("Progress: Server Pack").
 
-**Needs Horizon Nightly 2026-12-06 (`11cd443`).** In the launcher: new instance › Version › the Dec 6 update; then
-search the mods for *Progress* and install it. Afterwards add the server address in Multiplayer yourself, and check
-Horizonmatica's keys in Options › Controls (some may clash with the map on M).
+**Needs Horizon 26.4.1 (Nightly 2026-12-24, `ee172b7`, or later) and launcher 0.2.125 or newer** (older launchers
+can't build Create). Make an instance on that version, search the mods for *Progress* and install it. Afterwards add
+the server address in Multiplayer yourself.
+
+Version 2.0.0:
 
 | Mod | Version | What it does |
 | --- | --- | --- |
-| `hub_authme` (Progress: Login) | 0.6.0 | the server's access check |
-| `serverkeys` (Progress: Keys) | 0.14.5 | keys and screens for the server's mods |
-| `stackoptimized` (Progress: Stack Sizes) | 2.2.0 | the server's stack sizes |
-| `hub_effortless` (Progress: Building) | 0.4.1 | build modes, opened by the server |
-| `horizonmatica` by keksi2k | 0.5.5 | schematics |
-| `perkgate_horizonmatica` (Progress: Printer Gate) | 0.2.1 | the printer opens with a server perk |
-| `hub_atlas` (Progress: Atlas) | 0.4.1-hub.3 | minimap and world map, surface only |
-| `create_rs` by leanwrldd | 0.1.7 | Create |
+| `hub_authme` (Progress: Login) | 0.6.1 | the server's access check |
+| `serverkeys` (Progress: Keys) | 0.14.6 | keys and screens for the server's mods |
+| `stackoptimized` (Progress: Stack Sizes) | 2.2.1 | the server's stack sizes |
+| `hub_effortless` (Progress: Building) | 0.4.2 | build modes, opened by the server (menu: numpad Enter) |
+| `horizonmatica_plus` (Horizonmatica+, from keksi2k's Horizonmatica) | 0.6.2 | schematics and the printer |
+| `perkgate_horizonmatica` (Progress: Printer Gate) | 0.3.0 | the printer opens with a server perk |
+| `hub_atlas` (Progress: Atlas) | 0.4.1-hub.4 | minimap and world map, surface only |
+| `create_rs` by leanwrldd | 0.1.10 | Create |
+
+Version 1.0.0 is the 26.3 set (Nightly 2026-12-06, `11cd443`). Voice chat is not included: no Simple Voice Chat
+client in the registry builds on 26.4.1 yet.
 
 The source is `mod/` (`horizon-mod.toml` lists the dependencies). Licence: MIT; each mod keeps its own.
