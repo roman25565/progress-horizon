@@ -8,13 +8,13 @@ launcher installs all of them with it. The same set also comes as the modpack `h
 can't build Create). Make an instance on that version, search the mods for *Progress* and install it. Afterwards add
 the server address in Multiplayer yourself.
 
-Version 2.0.0:
+Version 2.1.0:
 
 | Mod | Version | What it does |
 | --- | --- | --- |
 | `hub_authme` (Progress: Login) | 0.6.1 | the server's access check |
 | `serverkeys` (Progress: Keys) | 0.14.6 | keys and screens for the server's mods |
-| `stackoptimized` (Progress: Stack Sizes) | 2.2.1 | the server's stack sizes |
+| `stackoptimized` (Progress: Stack Sizes) | 2.3.0 | every item to 64 (tools stay 1), as the server |
 | `hub_effortless` (Progress: Building) | 0.4.2 | build modes, opened by the server (menu: numpad Enter) |
 | `horizonmatica_plus` (Horizonmatica+, from keksi2k's Horizonmatica) | 0.6.2 | schematics and the printer |
 | `perkgate_horizonmatica` (Progress: Printer Gate) | 0.3.0 | the printer opens with a server perk |
