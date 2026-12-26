@@ -8,7 +8,7 @@ launcher installs all of them with it. The same set also comes as the modpack `h
 can't build Create). Make an instance on that version, search the mods for *Progress* and install it. Afterwards add
 the server address in Multiplayer yourself.
 
-Version 2.2.1:
+Version 2.3.0:
 
 | Mod | Version | What it does |
 | --- | --- | --- |
@@ -19,6 +19,7 @@ Version 2.2.1:
 | `horizonmatica_plus` (Horizonmatica+, from keksi2k's Horizonmatica) | 0.6.3 | schematics and the printer |
 | `perkgate_horizonmatica` (Progress: Printer Gate) | 0.3.1 | Horizonmatica+ opens with a server perk |
 | `hub_atlas` (Progress: Atlas) | 0.4.1-hub.4 | minimap and world map, surface only |
+| `fpsprof` (FPS Profiler) | 0.3.0 | `/fps`; once a minute tells the server the FPS, long frames, ping and blocks it put back (off: `/fps report off`) |
 | `create_rs` by leanwrldd | 0.1.10 | Create |
 
 Version 1.0.0 is the 26.3 set (Nightly 2026-12-06, `11cd443`). Voice chat is not included: no Simple Voice Chat
