@@ -1,6 +1,6 @@
 id = "progress"
 name = "Progress"
-version = "2.2.0"
+version = "2.2.1"
 description = "Installs every client mod of the Progress server as dependencies, pinned by version. No code of its own."
 authors = ["roman25565"]
 license = "MIT"
@@ -15,7 +15,7 @@ mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [dependencies]
 hub_authme = { version = "=0.6.1", reason = "the server's access check" }
-serverkeys = { version = "=0.14.6", reason = "keys and screens for the server's mods" }
+serverkeys = { version = "=0.14.7", reason = "keys and screens for the server's mods" }
 stackoptimized = { version = "=2.3.0", reason = "the server's stack sizes (every item to 64)" }
 hub_effortless = { version = "=0.4.3", reason = "build modes the server opens" }
 perkgate_horizonmatica = { version = "=0.3.1", reason = "printer perk gate" }
