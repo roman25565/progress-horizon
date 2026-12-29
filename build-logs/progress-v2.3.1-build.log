@@ -1,0 +1,20 @@
+# Build proof: progress 2.3.1
+date: 2026-12-29T20:14:25Z
+rustc: rustc 1.99.1 (58cf8f9c3 2026-10-13)
+cargo-horizon-mod: built from horizon ee172b7b26ebc080a62d0914363e5e3c4de68c84 (the registry's horizon-rev)
+source: v2.3.1 (759064876a2ce4a9e7144e4f18891c1901fe9419)
+sanity: the same tool packs the 2.3.0 sources to that release's exact SHA-256 (d67a9b9a...)
+No launcher build ran for this version. Against 2.3.0 only the version number and the hub_atlas requirement changed; there is no code.
+--- cargo horizon-mod check progress-2.3.1.hmod
+progress 2.3.1 (native-mod, format native-1/fe2aeab55844548807f4d4569ef6d4eae54906b1/4b21053b491513f3991272cca1898e39889de06c, for 26.4.1)
+  5114 bytes, SHA-256 cde12a3788801d2b201c0b6cae2f9ccb1fe9f3921f37d227d8d706d71c62347f, unsigned
+  depends on create_rs =0.1.10
+  depends on fpsprof =0.3.0
+  depends on horizonmatica_plus =0.6.3
+  depends on hub_atlas ^0.4.1-hub.4
+  depends on hub_authme =0.6.1
+  depends on hub_effortless =0.4.3
+  depends on perkgate_horizonmatica =0.3.1
+  depends on serverkeys =0.14.7
+  depends on stackoptimized =2.3.0
+  native source: unsandboxed; not executed by the registry check. Compile and test against the exact pinned Horizon and Mixins revisions before review.
