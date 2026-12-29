@@ -1,6 +1,6 @@
 id = "progress"
 name = "Progress"
-version = "2.3.0"
+version = "2.3.1"
 description = "Installs every client mod of the Progress server as dependencies, pinned by version. No code of its own."
 authors = ["roman25565"]
 license = "MIT"
@@ -19,7 +19,7 @@ serverkeys = { version = "=0.14.7", reason = "keys and screens for the server's 
 stackoptimized = { version = "=2.3.0", reason = "the server's stack sizes (every item to 64)" }
 hub_effortless = { version = "=0.4.3", reason = "build modes the server opens" }
 perkgate_horizonmatica = { version = "=0.3.1", reason = "printer perk gate" }
-hub_atlas = { version = "=0.4.1-hub.4", reason = "minimap and world map" }
+hub_atlas = { version = "^0.4.1-hub.4", reason = "minimap and world map" }
 create_rs = { version = "=0.1.10", reason = "Create, the version the server runs" }
 fpsprof = { version = "=0.3.0", reason = "shows the server owner what makes the game lag: a short FPS and ping summary once a minute (off: /fps report off)" }
 horizonmatica_plus = { version = "=0.6.3", reason = "schematics and the printer (gated by a perk on the server)" }

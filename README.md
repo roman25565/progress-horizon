@@ -1,14 +1,14 @@
 # Progress
 
 One mod to install for players of the Progress server on [Horizon](https://playhorizon.dev) (Minecraft: Java Edition
-26.4.1 in Rust). It has no code of its own: it lists the server's client mods as dependencies, pinned by version, so the
+26.4.1 in Rust). It has no code of its own: it lists the server's client mods as dependencies, pinned by version (the map by range), so the
 launcher installs all of them with it. The same set also comes as the modpack `hub_pack` ("Progress: Server Pack").
 
 **Needs Horizon 26.4.1 (Nightly 2026-12-24, `ee172b7`, or later) and launcher 0.2.125 or newer** (older launchers
 can't build Create). Make an instance on that version, search the mods for *Progress* and install it. Afterwards add
 the server address in Multiplayer yourself.
 
-Version 2.3.0:
+Version 2.3.1:
 
 | Mod | Version | What it does |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Version 2.3.0:
 | `hub_effortless` (Progress: Building) | 0.4.3 | build modes, opened by the server (menu: numpad Enter) |
 | `horizonmatica_plus` (Horizonmatica+, from keksi2k's Horizonmatica) | 0.6.3 | schematics and the printer |
 | `perkgate_horizonmatica` (Progress: Printer Gate) | 0.3.1 | Horizonmatica+ opens with a server perk |
-| `hub_atlas` (Progress: Atlas) | 0.4.1-hub.4 | minimap and world map, surface only |
+| `hub_atlas` (Progress: Atlas) | 0.4.1-hub.4 or newer 0.4.x | minimap and world map, surface only |
 | `fpsprof` (FPS Profiler) | 0.3.0 | `/fps`; once a minute tells the server the FPS, long frames, ping and blocks it put back (off: `/fps report off`) |
 | `create_rs` by leanwrldd | 0.1.10 | Create |
 
