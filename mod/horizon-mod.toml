@@ -1,6 +1,6 @@
 id = "progress"
 name = "Progress"
-version = "2.3.1"
+version = "2.3.2"
 description = "Installs every client mod of the Progress server as dependencies, pinned by version. No code of its own."
 authors = ["roman25565"]
 license = "MIT"
@@ -23,3 +23,4 @@ hub_atlas = { version = "^0.4.1-hub.4", reason = "minimap and world map" }
 create_rs = { version = "=0.1.10", reason = "Create, the version the server runs" }
 fpsprof = { version = "=0.3.0", reason = "shows the server owner what makes the game lag: a short FPS and ping summary once a minute (off: /fps report off)" }
 horizonmatica_plus = { version = "=0.6.3", reason = "schematics and the printer (gated by a perk on the server)" }
+hub_jei = { version = "^0.5.0-hub.6", reason = "item and recipe viewer with the recipes of Create's machines (R recipes, U uses, Ctrl+O hides it)" }
