@@ -1,0 +1,20 @@
+# Build proof: progress 2.3.2
+date: 2027-01-01T09:57:22Z
+rustc: rustc 1.99.1 (58cf8f9c3 2026-10-13)
+cargo-horizon-mod: built from horizon ee172b7b26ebc080a62d0914363e5e3c4de68c84 (the registry's horizon-rev)
+source: v2.3.2 (3239d595ad5b632695dc4cb8f0579d45b8ba80a7)
+Against 2.3.1 only the version number and a new requirement (hub_jei ^0.5.0-hub.6) changed; there is no code.
+--- cargo horizon-mod check progress-2.3.2.hmod
+progress 2.3.2 (native-mod, format native-1/fe2aeab55844548807f4d4569ef6d4eae54906b1/4b21053b491513f3991272cca1898e39889de06c, for 26.4.1)
+  5182 bytes, SHA-256 31c5a8a77d951512f540a2c854d9e1751cbac7175307c27efbc422a6ff969053, unsigned
+  depends on create_rs =0.1.10
+  depends on fpsprof =0.3.0
+  depends on horizonmatica_plus =0.6.3
+  depends on hub_atlas ^0.4.1-hub.4
+  depends on hub_authme =0.6.1
+  depends on hub_effortless =0.4.3
+  depends on hub_jei ^0.5.0-hub.6
+  depends on perkgate_horizonmatica =0.3.1
+  depends on serverkeys =0.14.7
+  depends on stackoptimized =2.3.0
+  native source: unsandboxed; not executed by the registry check. Compile and test against the exact pinned Horizon and Mixins revisions before review.
